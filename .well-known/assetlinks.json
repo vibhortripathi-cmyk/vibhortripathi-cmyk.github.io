@@ -3,7 +3,7 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "snakeladder.aap.Laurand-ladders",
+      "package_name": "snakeladder.aap",
       "sha256_cert_fingerprints": [
         "B0:C1:2E:32:2C:11:DD:F4:F4:98:7A:C2:29:25:17:F7:CB:73:38:FE:8F:C0:19:49:85:04:F3:1B:82:78:5E:C0"
       ]
