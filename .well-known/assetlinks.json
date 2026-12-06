@@ -15,7 +15,8 @@
       "namespace": "android_app",
       "package_name": "io.github.vibhortripathi_cmyk.edupop",
       "sha256_cert_fingerprints": [
-        "18:82:29:13:13:9A:20:4B:60:46:27:0A:0A:5F:87:70:FF:0C:7A:69:FE:5E:E6:42:35:D9:69:A2:E5:74:83:3E"
+        "18:82:29:13:13:9A:20:4B:60:46:27:0A:0A:5F:87:70:FF:0C:7A:69:FE:5E:E6:42:35:D9:69:A2:E5:74:83:3E",
+        "58:DB:9C:A1:FE:12:A7:48:11:07:C0:FD:80:CC:3A:AE:6E:94:E6:9E:00:87:88:36:C4:D3:5A:E4:26:FE:39:D6"
       ]
     }
   }
