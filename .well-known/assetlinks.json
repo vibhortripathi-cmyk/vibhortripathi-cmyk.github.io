@@ -4,8 +4,19 @@
     "target": {
       "namespace": "android_app",
       "package_name": "snakeladder.aap",
-      "sha256_cert_fingerprints":
-        ["B0:C1:2E:32:2C:11:DD:F4:F4:98:7A:C2:29:25:17:F7:CB:73:38:FE:8F:C0:19:49:85:04:F3:1B:82:78:5E:C0"]
+      "sha256_cert_fingerprints": [
+        "B0:C1:2E:32:2C:11:DD:F4:F4:98:7A:C2:29:25:17:F7:CB:73:38:FE:8F:C0:19:49:85:04:F3:1B:82:78:5E:C0"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.vibhortripathi_cmyk.edupop",
+      "sha256_cert_fingerprints": [
+        "18:82:29:13:13:9A:20:4B:60:46:27:0A:0A:5F:87:70:FF:0C:7A:69:FE:5E:E6:42:35:D9:69:A2:E5:74:83:3E"
+      ]
     }
   }
 ]
